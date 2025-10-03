@@ -17,6 +17,15 @@ The user interface in Tauri apps currently leverages [`tao`](https://docs.rs/tao
 
 To learn more about the details of how all of these pieces fit together, please consult this [ARCHITECTURE.md](https://github.com/tauri-apps/tauri/blob/dev/ARCHITECTURE.md) document.
 
+### How does `tauri` work?
+
+Check out this interactive walkthrough of the `tauri` codebase on CodeCanvas [here](https://www.code-canvas.com/?session=unauthenticatedGithub&repo=tauri&owner=tauri-apps&branch=dev&OnboardingTutorial=true).
+
+To update the diagram, follow the quick tutorial [here](https://docs.code-canvas.com/updating-diagram).
+
+<img width="1916" alt="CodeCanvas Screenshot" src="https://codecanvas-media-public.s3.amazonaws.com/images/codecanvas-readme-screenshot.png" />
+
+
 ## Getting Started
 
 If you are interested in making a tauri app, please visit the [documentation website](https://tauri.app).
